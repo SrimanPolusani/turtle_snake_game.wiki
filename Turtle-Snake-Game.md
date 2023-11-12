@@ -223,4 +223,9 @@ class Food(Turtle):
         self.goto(random_x, random_y)
         self.color(COLORS_LST[a_determinator()])
 ```
+5. highscore.txt
+```
+21
+```
+
 
